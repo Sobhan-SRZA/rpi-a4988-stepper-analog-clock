@@ -174,6 +174,8 @@ rpi-a4988-stepper-analog-clock/
 
 📹 [Watch Demo Video](./docs/demo.mp4)
 
+<video src="./docs/demo.mp4" controls></video>
+
 ---
 
 ## 📝 Notes
