@@ -17,6 +17,7 @@ Each motor independently controls the second, minute, and hour hands and stays s
   - [💻 Software Requirements](#-software-requirements)
   - [🚀 Installation \& Usage](#-installation--usage)
   - [🔌 Proteus Simulation](#-proteus-simulation)
+    - [Installing DRV8825 Library in Proteus](#installing-drv8825-library-in-proteus)
   - [📁 Project Structure](#-project-structure)
   - [🎥 Demo](#-demo)
   - [📝 Notes](#-notes)
@@ -145,7 +146,40 @@ A complete Proteus 8 simulation is included:
 
 📁 `proteus/analog-clock.pdsprj`
 
-You can also find the **DRV8825 Stepper Motor Driver Library** for Proteus in the `docs/` folder.
+### Installing DRV8825 Library in Proteus
+
+The simulation uses the **DRV8825 Stepper Motor Driver** library. Follow these steps to install it:
+
+1. Download the library from this repository:
+   - File location: [`docs/DRV8825 Stepper Motor Driver Library for Proteus V1.0.zip`](./docs/DRV8825%20Stepper%20Motor%20Driver%20Library%20for%20Proteus%20V1.0.zip)
+
+2. Extract the ZIP file. You will see two folders:
+   - `LIB`
+   - `MODELS`
+
+3. Copy the contents to your Proteus installation directory:
+
+   **For Proteus 8 (most common path):**
+   ```
+   C:\Program Files (x86)\Labcenter Electronics\Proteus 8 Professional\
+   ```
+
+   - Copy all files from the extracted `LIB` folder →  
+     `C:\Program Files (x86)\Labcenter Electronics\Proteus 8 Professional\DATA\LIBRARY`
+
+   - Copy all files from the extracted `MODELS` folder →  
+     `C:\Program Files (x86)\Labcenter Electronics\Proteus 8 Professional\DATA\MODELS`
+
+4. Restart Proteus completely.
+
+5. Open the simulation file:
+   ```
+   proteus/analog-clock.pdsprj
+   ```
+
+6. The DRV8825 components should now appear correctly.
+
+> **Tip:** If Proteus is installed in a different location, just search for the `LIBRARY` and `MODELS` folders inside the Proteus installation directory.
 
 ---
 
@@ -172,9 +206,7 @@ rpi-a4988-stepper-analog-clock/
 
 ![Demo Screenshot](./docs/demo.png)
 
-📹 [Watch Demo Video](./docs/demo.mp4)
-
-<video src="./docs/demo.mp4" controls></video>
+<video src="./docs/demo.mp4" alt="📹 Watch Demo Video" controls></video>
 
 ---
 
